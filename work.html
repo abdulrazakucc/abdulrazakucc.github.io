@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Practice areas | Abdul Razak, PhD</title>
-  <meta name="description" content="Four practice areas where probabilistic AI research meets production machine learning: generative AI for diagnosis, probabilistic modelling, multi-objective optimisation and research to production." />
+  <meta name="description" content="Four areas of work, from using AI to find the cause of problems to turning research into working products." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -40,54 +40,51 @@
         <p class="eyebrow">Practice</p>
         <h1>Four practice areas, one underlying craft.</h1>
         <p class="lede">
-          My work sits where probabilistic reasoning meets production engineering. The four areas
-          below are the ones I have worked in for many years, first in research and then in industry.
-          Each one sets out the kind of problem involved, how I approach it and where the work was done.
+          My work sits where research meets everyday engineering. Below are the four areas I have
+          worked in for many years, first in research and then in industry. For each one I explain
+          the problem, how I approach it and where I did the work.
         </p>
       </div>
     </section>
 
     <section class="section">
-      <article class="practice" id="genai-diagnosis">
+      <article class="practice" id="finding-causes">
         <aside class="practice-side">
           <span class="practice-num">Practice 01</span>
-          <h3>Generative AI for Diagnosis and Root-Cause Analysis</h3>
+          <h3>Using AI to Find the Cause of Problems</h3>
           <span class="practice-tag">Current focus</span>
         </aside>
         <div class="practice-body">
           <p>
-            Large operational systems produce far more data than any team can read. When something
-            fails, the hard part is rarely finding what changed. It is working out which change
-            matters, and why.
+            Large computer systems produce far more data than any team can read. When something breaks,
+            the hard part is rarely spotting that something changed. It is working out which change
+            actually caused the problem.
           </p>
 
           <p>
-            At Extreme Networks I lead the data-science work on generative models for this kind of
-            diagnosis. The language model never works from raw data alone. Anomaly detection supplies
-            the evidence, a knowledge graph supplies the structure of the domain, and the language
-            model generates and explains hypotheses over that evidence.
+            At Extreme Networks I lead the data-science work on AI systems that do this detective work.
+            The AI does not guess from raw data. First, statistical checks pick out unusual behaviour.
+            Next, a map of how the equipment fits together adds context. Only then does an AI language
+            model suggest the likely causes and explain them in plain words.
           </p>
 
           <p>
-            The work includes <strong>agent workflows</strong> that triage connectivity, roaming and
-            device-health problems across thousands of access points and switches, and that draft the
-            remediation steps an operator then applies. It also includes
-            <strong>correlation and inference pipelines</strong> over telemetry, device health and
-            client-experience metrics. With these in place, investigating a routine fault takes
-            seconds rather than hours.
+            These systems look into problems with devices connecting to the network, staying connected
+            as people move around a building, and equipment health, across thousands of network devices.
+            They also suggest the steps an engineer should take to fix each problem. Looking into a
+            routine fault now takes seconds instead of hours.
           </p>
 
           <p>
-            The design carries over to any field with high-volume operational data: ground the model
-            in evidence and structure, and use it for the reasoning and explanation that a person needs
-            in order to act.
+            The same approach works in any industry with large amounts of day-to-day data: base the AI
+            on real evidence, and use it to give people clear explanations they can act on.
           </p>
 
-          <div class="practice-pillset" aria-label="Methods and tools">
-            <span>Large language models</span>
-            <span>Agent workflows</span>
+          <div class="practice-pillset" aria-label="Skills and tools">
+            <span>AI language models</span>
+            <span>AI agents</span>
+            <span>Spotting unusual data</span>
             <span>Knowledge graphs</span>
-            <span>Anomaly detection</span>
             <span>Python</span>
             <span>PySpark</span>
             <span>PyFlink</span>
@@ -98,117 +95,106 @@
         </div>
       </article>
 
-      <article class="practice" id="probabilistic-modelling">
+      <article class="practice" id="uncertain-data">
         <aside class="practice-side">
           <span class="practice-num">Practice 02</span>
-          <h3>Probabilistic Modelling for Decisions</h3>
+          <h3>Making Decisions with Uncertain Data</h3>
           <span class="practice-tag">Foundation</span>
         </aside>
         <div class="practice-body">
           <p>
-            Real-world data is incomplete and noisy. A model that states its uncertainty is more useful
-            than one that gives a single confident answer, because the right decision depends on how
-            sure we can be.
+            Real-world data is often incomplete or noisy. A good model says how sure it is, not just
+            what it thinks, because the right decision depends on how far you can trust the answer.
           </p>
 
           <p>
-            At Johnson Controls I was the machine-learning lead for the intrusion-alarm, access-control
-            and retail-analytics product lines. I built relational probabilistic models in
-            <strong>BLOG</strong> and Bayesian models in <strong>PyMC3</strong> across multi-site
-            estates. They were used for alarm-panel classification by Pareto optimisation, root-cause
-            analysis of events, and site-independent signature generation for predictive security
-            analysis. Eight of my nine granted US patents came from this work.
+            At Johnson Controls I led the machine-learning work for products covering intruder alarms,
+            building access control and retail data. I built models that worked across many buildings
+            and sites. They sorted alarm panels into groups, traced events back to their causes, and
+            spotted early warning signs of security problems. Eight of my nine US patents came from this
+            work.
           </p>
 
           <p>
-            Before that, as a Science Foundation Ireland post-doctoral fellow at the Insight Centre for
-            Data Analytics, I worked on probabilistic graphical models, clustering and influence
-            diagrams for industrial decision problems. That work was part of a joint machine-learning
-            research programme with United Technology Research Centre.
+            Before that, as a Science Foundation Ireland research fellow at the Insight Centre for Data
+            Analytics, I worked on ways to make decisions from uncertain data, as part of a research
+            programme with United Technology Research Centre.
           </p>
 
-          <div class="practice-pillset" aria-label="Methods and tools">
-            <span>Bayesian inference</span>
+          <div class="practice-pillset" aria-label="Skills and tools">
+            <span>Statistics and probability</span>
+            <span>Machine learning</span>
+            <span>Grouping similar data</span>
+            <span>Finding root causes</span>
             <span>PyMC3</span>
             <span>BLOG</span>
-            <span>Probabilistic graphical models</span>
-            <span>Influence diagrams</span>
-            <span>Clustering</span>
-            <span>Root-cause analysis</span>
-            <span>Pareto optimisation</span>
           </div>
           <p class="practice-foot">Johnson Controls (2017 to 2020) and the Insight Centre for Data Analytics (2014 to 2017).</p>
         </div>
       </article>
 
-      <article class="practice" id="multi-objective">
+      <article class="practice" id="competing-goals">
         <aside class="practice-side">
           <span class="practice-num">Practice 03</span>
-          <h3>Multi-Objective Optimisation and Preference Inference</h3>
-          <span class="practice-tag">Research line</span>
+          <h3>Balancing Competing Goals</h3>
+          <span class="practice-tag">Research</span>
         </aside>
         <div class="practice-body">
           <p>
-            Most real decisions balance several goals that pull against each other, such as cost
-            against reliability. A single weighted score hides those trade-offs. My research asks how
-            to make good decisions from the trade-offs a decision maker is willing to state, even when
-            those statements are imprecise.
+            Most real decisions involve goals that pull in different directions, such as keeping costs
+            down while keeping quality high. Squashing everything into a single score hides those
+            trade-offs. My research looked at how to find good choices using only the trade-offs a
+            person is willing to state, even when they cannot say exactly how much each goal matters.
           </p>
 
           <p>
-            This was the subject of my PhD at the National University of Ireland, Cork, on
-            <em>Reasoning with Imprecise Trade-offs in Decision Making under Certainty and
-            Uncertainty</em>, supervised by Nic Wilson and funded by the IRCSET / IBM Enterprise
-            Partnership Scheme. With colleagues including researchers at IBM Research Dublin, I
-            published at <strong><a class="conf-link" href="https://aaai.org/" target="_blank" rel="noopener noreferrer" title="Association for the Advancement of Artificial Intelligence">AAAI</a>, <a class="conf-link" href="https://www.ijcai.org/" target="_blank" rel="noopener noreferrer" title="International Joint Conference on Artificial Intelligence">IJCAI</a>, <a class="conf-link" href="https://www.auai.org/" target="_blank" rel="noopener noreferrer" title="Conference on Uncertainty in Artificial Intelligence">UAI</a>, <a class="conf-link" href="https://www.a4cp.org/" target="_blank" rel="noopener noreferrer" title="International Conference on Principles and Practice of Constraint Programming">CP</a> and <a class="conf-link" href="https://ictai.computer.org/" target="_blank" rel="noopener noreferrer" title="IEEE International Conference on Tools with Artificial Intelligence">ICTAI</a></strong>
-            on multi-objective influence diagrams, multi-objective constraint optimisation with
-            trade-offs, and preference inference based on lexicographic and weighted-average models.
+            This was the subject of my PhD at the National University of Ireland, Cork, supervised by
+            Nic Wilson. With colleagues, including researchers at IBM Research in Dublin, I published
+            this work at leading AI conferences:
+            <a class="conf-link" href="https://aaai.org/" target="_blank" rel="noopener noreferrer" title="Association for the Advancement of Artificial Intelligence">AAAI</a>, <a class="conf-link" href="https://www.ijcai.org/" target="_blank" rel="noopener noreferrer" title="International Joint Conference on Artificial Intelligence">IJCAI</a>, <a class="conf-link" href="https://www.auai.org/" target="_blank" rel="noopener noreferrer" title="Conference on Uncertainty in Artificial Intelligence">UAI</a>, <a class="conf-link" href="https://www.a4cp.org/" target="_blank" rel="noopener noreferrer" title="International Conference on Principles and Practice of Constraint Programming">CP</a> and <a class="conf-link" href="https://ictai.computer.org/" target="_blank" rel="noopener noreferrer" title="IEEE International Conference on Tools with Artificial Intelligence">ICTAI</a>.
           </p>
 
           <p>
-            The methods also work in industry. At Extreme Networks I adapted them to rank
-            recommendations for customers whose priorities differ in reliability, cost and coverage.
+            The same ideas work in industry. At Extreme Networks I used them to rank recommendations for
+            customers who care about different things, such as reliability, cost and coverage.
           </p>
 
-          <div class="practice-pillset" aria-label="Methods and tools">
-            <span>Multi-objective optimisation</span>
-            <span>Preference elicitation</span>
-            <span>Preference inference</span>
-            <span>Constraint programming</span>
-            <span>Influence diagrams</span>
+          <div class="practice-pillset" aria-label="Skills and tools">
+            <span>Weighing trade-offs</span>
+            <span>Understanding preferences</span>
+            <span>Optimisation</span>
             <span>ILOG CPLEX</span>
             <span>LPSOLVE</span>
-            <span>C++ (STL, Boost, Eigen)</span>
+            <span>C++</span>
           </div>
-          <p class="practice-foot">National University of Ireland, Cork (2010 to 2014) and the Insight Centre for Data Analytics; applied at Extreme Networks.</p>
+          <p class="practice-foot">National University of Ireland, Cork (2010 to 2014) and the Insight Centre for Data Analytics; later used at Extreme Networks.</p>
         </div>
       </article>
 
-      <article class="practice" id="production-engineering">
+      <article class="practice" id="research-to-products">
         <aside class="practice-side">
           <span class="practice-num">Practice 04</span>
-          <h3>Research to Production</h3>
-          <span class="practice-tag">The connecting craft</span>
+          <h3>Turning Research into Working Products</h3>
+          <span class="practice-tag">What ties it together</span>
         </aside>
         <div class="practice-body">
           <p>
-            A model that works in a notebook still has to work in a live system, with real data
-            volumes, time limits and people who depend on its output. For more than a decade I have
-            taken machine-learning systems from prototype to production.
+            An idea that works in an experiment still has to work in a real system, with large amounts
+            of data, time limits and people who depend on the results. For more than ten years I have
+            taken AI systems from early experiments into everyday use.
           </p>
 
           <p>
-            I start from the constraints of the team that will run the system, and I keep the design
-            simple enough for that team to reason about from end to end. My training in mathematics
-            helps here: I define the problem precisely and write down the model before I write the code.
+            I start by learning what the team that will run the system needs, and I keep the design
+            simple enough for them to understand from start to finish.
           </p>
 
           <p>
-            This is the thread that links the other three areas. Research methods create value only
-            when they run reliably in production, on streaming and batch pipelines alike.
+            This is what ties the other three areas together. Research only creates value when it works
+            reliably in the real world.
           </p>
 
-          <div class="practice-pillset" aria-label="Methods and tools">
+          <div class="practice-pillset" aria-label="Skills and tools">
             <span>Python</span>
             <span>SQL</span>
             <span>PySpark</span>
@@ -216,9 +202,9 @@
             <span>AWS SageMaker</span>
             <span>AWS Athena</span>
             <span>Azure Databricks</span>
-            <span>Streaming and batch pipelines</span>
+            <span>Live and batch data pipelines</span>
           </div>
-          <p class="practice-foot">Applied in every industry role since 2017.</p>
+          <p class="practice-foot">Every industry role since 2017.</p>
         </div>
       </article>
     </section>
@@ -228,43 +214,38 @@
         <p class="section-eyebrow">Where this has been done</p>
         <h2>The organisations behind the work.</h2>
         <p class="section-sub">
-          The practice areas above run across these roles, from teaching mathematics to leading
-          data science in industry.
+          The four areas above run through all of these roles.
         </p>
       </header>
 
       <div class="prose">
         <p>
-          <strong>Extreme Networks</strong>, Staff Data Scientist (since 2020). I lead the
-          data-science work on generative models for diagnosis. This includes agent workflows for
-          triage and remediation, correlation and inference pipelines over telemetry and
-          client-experience metrics, and preference-based ranking of recommendations.
+          <strong>Extreme Networks</strong>, Staff Data Scientist (since 2020). I lead the data-science
+          work on AI systems that find and explain network problems, suggest fixes, and rank
+          recommendations for customers.
         </p>
 
         <p>
-          <strong>Johnson Controls</strong>, Data Scientist (2017 to 2020). I was the machine-learning
-          lead for the intrusion-alarm, access-control and retail-analytics product lines. Eight of
-          my granted US patents came from this work.
+          <strong>Johnson Controls</strong>, Data Scientist (2017 to 2020). I led the machine-learning
+          work for intruder-alarm, building-access and retail-data products. Eight of my US patents came
+          from this work.
         </p>
 
         <p>
-          <strong>Insight Centre for Data Analytics</strong>, NUI Cork, Science Foundation Ireland
-          Post-Doctoral Fellow (2014 to 2017). I worked on probabilistic graphical models, clustering
-          and influence diagrams in a joint programme with United Technology Research Centre, and on
-          preference inference, partly with IBM Research Dublin.
+          <strong>Insight Centre for Data Analytics</strong>, NUI Cork, research fellow funded by Science
+          Foundation Ireland (2014 to 2017). I worked on ways to make decisions under uncertainty, in a
+          programme with United Technology Research Centre and partly with IBM Research in Dublin.
         </p>
 
         <p>
-          <strong>National University of Ireland, Cork</strong>, PhD in Computer Science (Artificial
-          Intelligence) (2010 to 2014). My doctoral research, funded by the IRCSET / IBM Enterprise
-          Partnership Scheme, developed methods for reasoning with imprecise trade-offs in decision
-          making under certainty and uncertainty.
+          <strong>National University of Ireland, Cork</strong>, PhD in Artificial Intelligence (2010 to
+          2014). My research, funded by IRCSET together with IBM, was about making good decisions when
+          goals compete and preferences are not fully known.
         </p>
 
         <p>
-          <strong>Osmania University</strong>, Lecturer in Mathematics (2005 to 2010). I taught
-          algebra, real and numerical analysis, calculus, and probability and statistics to
-          undergraduate students.
+          <strong>Osmania University</strong>, Lecturer in Mathematics (2005 to 2010). I taught algebra,
+          calculus, and probability and statistics to university students.
         </p>
       </div>
     </section>
@@ -277,14 +258,14 @@
       <div class="navcards">
         <a class="navcard" href="research.html">
           <p class="navcard-eyebrow">Research</p>
-          <h3>Publications and academic service</h3>
-          <p>The peer-reviewed research at AAAI, IJCAI, UAI, CP and ICTAI that underpins these practice areas.</p>
+          <h3>Publications, reviewing and talks</h3>
+          <p>The published research behind these four areas.</p>
           <span class="btn-arrow">Read the research</span>
         </a>
         <a class="navcard" href="patents.html">
           <p class="navcard-eyebrow">Patents</p>
           <h3>Nine granted US patents</h3>
-          <p>The inventions that have come out of the industrial work, grouped by theme.</p>
+          <p>The inventions that came out of my industry work, grouped by topic.</p>
           <span class="btn-arrow">View patents</span>
         </a>
       </div>

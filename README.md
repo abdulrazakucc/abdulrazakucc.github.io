@@ -13,7 +13,7 @@ This is a multi-page static site built with vanilla HTML, CSS and a small JavaSc
 ├── index.html           Home page: hero, currently, explore the site
 ├── about.html           Personal narrative and background
 ├── work.html            Four practice areas (not a CV timeline)
-├── research.html        Publications, academic service, education
+├── research.html        Publications, reviewing, talks, education
 ├── patents.html         Nine granted US patents, grouped by theme
 ├── contact.html         Professional networks (no email or phone)
 ├── assets/
