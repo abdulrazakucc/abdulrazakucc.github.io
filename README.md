@@ -1,6 +1,6 @@
 # abdulrazakucc.github.io
 
-Personal portfolio of **Dr. Abdul Razak**, Staff Data Scientist in AI and Machine Learning Research.
+Personal portfolio of **Abdul Razak, PhD**, Staff Data Scientist in AI and Machine Learning Research.
 
 Live site: <https://abdulrazakucc.github.io/>
 
@@ -55,4 +55,4 @@ The Pages build status is available at <https://github.com/abdulrazakucc/abdulra
 
 ## Licence
 
-Content (biography, descriptions, photographs) is the property of Dr. Abdul Razak. The site source (HTML, CSS, JavaScript scaffold) is free to reuse under the MIT licence.
+Content (biography, descriptions, photographs) is the property of Abdul Razak, PhD. The site source (HTML, CSS, JavaScript scaffold) is free to reuse under the MIT licence.
