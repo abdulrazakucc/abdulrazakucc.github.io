@@ -287,14 +287,16 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: block; }
   display: flex;
   flex-direction: column;
   gap: clamp(16px, 2vw, 22px);
+  width: 100%;
+  max-width: 360px;
+  justify-self: end;
 }
+@media (max-width: 880px) { .hero-aside { justify-self: center; } }
 
 .hero-portrait {
   display: block;
   width: 100%;
-  max-width: 300px;
   height: auto;
-  margin: 0 auto;
   border-radius: var(--radius-lg);
   border: 1px solid var(--line);
   box-shadow: var(--shadow-lg);
@@ -502,7 +504,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: block; }
 /* ---------- About ---------- */
 .about-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
   gap: clamp(28px, 5vw, 56px);
   align-items: start;
 }
@@ -522,12 +524,11 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: block; }
 .profile-photo {
   display: block;
   width: 100%;
-  max-width: 240px;
   height: auto;
   border-radius: var(--radius);
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
-  margin: 0 auto 22px;
+  margin: 0 0 22px;
 }
 
 .about-side h3 {
