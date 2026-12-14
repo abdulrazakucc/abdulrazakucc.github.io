@@ -10,12 +10,13 @@
   }
 
   function initTheme() {
-    const stored = localStorage.getItem(STORAGE_KEY);
+    let stored = null;
+    try { stored = localStorage.getItem(STORAGE_KEY); } catch (e) { /* storage blocked */ }
     if (stored === "light" || stored === "dark") {
       applyTheme(stored);
       return;
     }
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    const prefersDark = !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
     applyTheme(prefersDark ? "dark" : "light");
   }
 
@@ -26,7 +27,7 @@
     toggle.addEventListener("click", function () {
       const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
       applyTheme(next);
-      localStorage.setItem(STORAGE_KEY, next);
+      try { localStorage.setItem(STORAGE_KEY, next); } catch (e) { /* storage blocked */ }
     });
   }
 
@@ -35,7 +36,7 @@
   if (y) y.textContent = new Date().getFullYear();
 
   // ---------- Scroll-reveal for sections ----------
-  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reduceMotion = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
 
   if ("IntersectionObserver" in window && !reduceMotion) {
     const targets = document.querySelectorAll(".section, .hero-stats, .timeline-item, .card, .edu-item, .contact-card");
@@ -48,7 +49,7 @@
           io.unobserve(entry.target);
         }
       });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    }, { rootMargin: "0px 0px -5% 0px", threshold: 0 });
 
     targets.forEach(function (el) { io.observe(el); });
   }

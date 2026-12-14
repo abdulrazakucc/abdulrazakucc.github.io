@@ -88,6 +88,7 @@ a:hover { color: var(--accent-deep); text-decoration: underline; }
   position: sticky; top: 0; z-index: 50;
   display: flex; align-items: center; gap: 16px;
   padding: 14px clamp(20px, 4vw, 48px);
+  background: var(--bg);
   background: color-mix(in oklab, var(--bg) 88%, transparent);
   backdrop-filter: saturate(140%) blur(12px);
   -webkit-backdrop-filter: saturate(140%) blur(12px);
@@ -154,6 +155,28 @@ a:hover { color: var(--accent-deep); text-decoration: underline; }
 .theme-toggle .icon-moon { display: none; }
 html[data-theme="dark"] .theme-toggle .icon-sun { display: none; }
 html[data-theme="dark"] .theme-toggle .icon-moon { display: block; }
+
+/* Small screens: brand and theme button on the first row, the menu below
+   it (wrapping if needed), and a header that scrolls away to free up the screen. */
+@media (max-width: 720px) {
+  .topbar {
+    position: relative;
+    flex-wrap: wrap;
+    gap: 10px 12px;
+    padding: 12px 16px 8px;
+  }
+  .brand { min-width: 0; }
+  .brand-text { font-size: 16px; }
+  .theme-toggle { margin-left: auto; flex: none; }
+  .nav {
+    order: 3;
+    flex: 1 0 100%;
+    flex-wrap: wrap;
+    gap: 2px;
+    margin: 0 -6px;
+  }
+  .nav a { padding: 7px 9px; }
+}
 
 /* ---------- Home hero ---------- */
 .hero {
