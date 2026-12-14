@@ -955,3 +955,186 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: block; }
     scroll-behavior: auto !important;
   }
 }
+
+/* ---------- One long page ---------- */
+/* Each former page is now a part of index.html. Its title block marks where it starts. */
+.part + .part > .page-hero { border-top: 1px solid var(--line); }
+.page-hero .part-title {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin: 0 0 18px;
+  color: var(--ink);
+  max-width: 22ch;
+}
+/* Jump targets clear the sticky header */
+main [id] { scroll-margin-top: 72px; }
+@media (max-width: 720px) { main [id] { scroll-margin-top: 0; } }
+
+/* ---------- Floating section-menu button ---------- */
+.to-menu {
+  position: fixed;
+  right: calc(20px + env(safe-area-inset-right, 0px));
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--accent);
+  background: linear-gradient(135deg, var(--accent), var(--accent-deep));
+  color: #fff;
+  box-shadow: 0 14px 30px -10px rgba(15, 23, 42, 0.55), 0 0 0 6px color-mix(in oklab, var(--accent) 18%, transparent);
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(14px);
+  pointer-events: none;
+  transition: opacity 220ms ease, transform 220ms ease;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+html[data-theme="dark"] .to-menu { color: #0b1020; }
+.to-menu svg { width: 22px; height: 22px; }
+.to-menu.is-visible { opacity: 1; transform: none; pointer-events: auto; }
+.to-menu:active { transform: scale(0.94); }
+.sheet-open .to-menu { opacity: 0; pointer-events: none; }
+
+/* ---------- Section menu (bottom sheet on phones, panel on larger screens) ---------- */
+.sheet-open, .sheet-open body { overflow: hidden; }
+.sheet { position: fixed; inset: 0; z-index: 90; }
+.sheet[hidden] { display: none; }
+.sheet__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(5, 10, 24, 0.5);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+  opacity: 0;
+  transition: opacity 300ms ease;
+}
+.sheet__panel {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  max-height: 86vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 12px max(18px, env(safe-area-inset-right, 0px)) calc(20px + env(safe-area-inset-bottom, 0px)) max(18px, env(safe-area-inset-left, 0px));
+  background: var(--bg-elev);
+  color: var(--ink);
+  border-top: 1px solid var(--line-strong);
+  border-radius: 24px 24px 0 0;
+  box-shadow: 0 -20px 50px -20px rgba(0, 0, 0, 0.45);
+  transform: translateY(100%);
+  transition: transform 360ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.sheet__panel::before {
+  content: "";
+  display: block;
+  width: 44px; height: 4px;
+  margin: 0 auto 16px;
+  border-radius: 4px;
+  background: var(--line-strong);
+}
+.sheet.is-open .sheet__backdrop { opacity: 1; }
+.sheet.is-open .sheet__panel { transform: none; }
+
+.sheet__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.sheet__kicker {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+}
+.sheet__title { margin: 4px 0 0; font-family: var(--serif); font-size: 26px; font-weight: 500; line-height: 1.1; color: var(--ink); }
+.sheet__close {
+  display: grid; place-items: center; flex: none;
+  width: 40px; height: 40px; padding: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.sheet__close svg { width: 18px; height: 18px; }
+
+.sheet__top {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 14px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--bg);
+  font: 600 15px/1 var(--sans);
+  cursor: pointer;
+}
+.sheet__top svg { width: 18px; height: 18px; }
+
+.sheet__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.sheet__item, .sheet__cv {
+  display: flex; align-items: center; gap: 12px;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--bg-soft);
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 200ms ease, border-color 200ms ease;
+}
+.sheet__item:hover, .sheet__cv:hover { text-decoration: none; color: var(--ink); border-color: var(--line-strong); }
+.sheet__n { font-family: var(--serif); font-size: 19px; font-weight: 600; color: var(--accent-text); min-width: 26px; }
+.sheet__item[aria-current="true"] {
+  border-color: var(--accent);
+  background: color-mix(in oklab, var(--accent) 14%, var(--bg-elev));
+}
+.sheet__item[aria-current="true"]::after {
+  content: "";
+  width: 7px; height: 7px;
+  margin-left: auto;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px color-mix(in oklab, var(--accent) 22%, transparent);
+}
+.sheet__cv { justify-content: center; margin-top: 10px; color: var(--accent-text); }
+.sheet__cv svg { width: 18px; height: 18px; flex: none; }
+.sheet.is-open .sheet__item { animation: sheet-in 420ms cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: calc(60ms + var(--i, 0) * 28ms); }
+@keyframes sheet-in { from { opacity: 0; transform: translateY(10px); } }
+
+/* Larger screens: a floating panel above the button instead of a bottom sheet */
+@media (min-width: 768px) {
+  .sheet__backdrop { background: rgba(5, 10, 24, 0.28); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .sheet__panel {
+    left: auto;
+    right: 24px;
+    bottom: 24px;
+    width: 400px;
+    max-height: calc(100vh - 48px);
+    padding: 22px;
+    border: 1px solid var(--line-strong);
+    border-radius: 22px;
+    box-shadow: var(--shadow-lg);
+    opacity: 0;
+    transform: translateY(16px) scale(0.98);
+    transform-origin: bottom right;
+    transition: transform 260ms cubic-bezier(0.2, 0.8, 0.2, 1), opacity 200ms ease;
+  }
+  .sheet__panel::before { display: none; }
+  .sheet.is-open .sheet__panel { opacity: 1; transform: none; }
+  .to-menu { right: 28px; bottom: 28px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sheet__panel, .sheet__backdrop, .to-menu { transition: none; }
+  .sheet.is-open .sheet__item { animation: none; }
+}

@@ -22,17 +22,17 @@
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="topbar">
-    <a class="brand" href="./" aria-label="Home">
+    <a class="brand" href="#top" aria-label="Back to top">
       <span class="brand-mark" aria-hidden="true">AR</span>
       <span class="brand-text">Abdul Razak, PhD</span>
     </a>
     <nav class="nav" aria-label="Primary">
-      <a href="./" aria-current="page">Home</a>
-      <a href="about.html">About</a>
-      <a href="work.html">Practice</a>
-      <a href="research.html">Research</a>
-      <a href="patents.html">Patents</a>
-      <a href="contact.html">Contact</a>
+      <a href="#top">Home</a>
+      <a href="#about">About</a>
+      <a href="#practice">Practice</a>
+      <a href="#research">Research</a>
+      <a href="#patents">Patents</a>
+      <a href="#contact">Contact</a>
       <a href="cv/Abdul-Razak-CV.pdf" target="_blank" rel="noopener">CV</a>
     </nav>
     <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme">
@@ -42,6 +42,7 @@
   </header>
 
   <main id="main">
+    <div class="part" id="top" data-title="Home">
     <section class="hero">
       <div class="hero-grid">
         <div class="hero-copy">
@@ -56,8 +57,8 @@
           </p>
 
           <div class="hero-cta">
-            <a class="btn btn-primary" href="work.html">Explore practice areas</a>
-            <a class="btn btn-ghost" href="about.html">Read my story</a>
+            <a class="btn btn-primary" href="#practice">Explore practice areas</a>
+            <a class="btn btn-ghost" href="#about">Read my story</a>
           </div>
 
           <ul class="quicklinks" aria-label="Professional profiles">
@@ -133,7 +134,7 @@
         </p>
         <p>
           I am open to new research opportunities, and I am keen to turn research into working systems
-          and products. <a href="research.html#collaborations">See the collaborations</a>.
+          and products. <a href="#collaborations">See the collaborations</a>.
         </p>
       </div>
     </section>
@@ -145,35 +146,35 @@
       </header>
 
       <div class="navcards">
-        <a class="navcard" href="about.html">
+        <a class="navcard" href="#about">
           <p class="navcard-eyebrow">01 &middot; About</p>
           <h3>The journey behind the work</h3>
           <p>From teaching mathematics at university, to AI research, to building AI tools used in industry.</p>
           <span class="btn-arrow">Read the story</span>
         </a>
 
-        <a class="navcard" href="work.html">
+        <a class="navcard" href="#practice">
           <p class="navcard-eyebrow">02 &middot; Practice</p>
           <h3>Four areas of expertise</h3>
           <p>Using AI to find the cause of problems, working with uncertain data, balancing competing goals, and turning research into working products.</p>
           <span class="btn-arrow">See practice areas</span>
         </a>
 
-        <a class="navcard" href="research.html">
+        <a class="navcard" href="#research">
           <p class="navcard-eyebrow">03 &middot; Research</p>
           <h3>Publications, reviewing and talks</h3>
           <p>Research papers at leading AI conferences and in a medical journal. Reviewer for an IEEE conference and an Elsevier journal. Talks at universities and research labs.</p>
           <span class="btn-arrow">View research</span>
         </a>
 
-        <a class="navcard" href="patents.html">
+        <a class="navcard" href="#patents">
           <p class="navcard-eyebrow">04 &middot; Patents</p>
           <h3>Nine granted US patents</h3>
           <p>Inventions that help people make decisions, manage alarms, keep buildings secure and find the causes of problems. Granted between 2019 and 2021.</p>
           <span class="btn-arrow">Browse patents</span>
         </a>
 
-        <a class="navcard" href="contact.html">
+        <a class="navcard" href="#contact">
           <p class="navcard-eyebrow">05 &middot; Contact</p>
           <h3>Where to find me</h3>
           <p>The best ways to reach me, and where to find my papers and patents online.</p>
@@ -188,21 +189,844 @@
         </a>
       </div>
     </section>
+  
+    </div>
+    <div class="part" id="about" data-title="About">
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <p class="eyebrow">About</p>
+        <h2 class="part-title">The journey behind the work.</h2>
+        <p class="lede">
+          A career built on a love of mathematics, a liking for messy real-world data, and a belief
+          that good research and good engineering go hand in hand.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="about-grid">
+        <div class="prose">
+          <h2 class="visually-hidden" style="position:absolute;left:-9999px">A short biography</h2>
+
+          <p>
+            I am a Staff Data Scientist at <strong>Extreme Networks</strong>. I lead work on AI
+            systems that find and explain problems in large computer networks. These systems combine
+            AI language models with proven statistical methods, so that a problem that once took hours
+            to investigate can now be explained in seconds.
+          </p>
+
+          <p>
+            My path here was not a straight line. I started as a <strong>mathematics lecturer</strong>
+            at Osmania University in Hyderabad, where I taught university students for five years.
+            My subjects included algebra, calculus, and probability and statistics. That training still
+            shapes how I work: it taught me to define a problem clearly and to think it through on paper
+            before writing any code.
+          </p>
+
+          <p>
+            In 2010 I moved to Cork, Ireland, to do a <strong>PhD in Artificial Intelligence</strong>
+            at the National University of Ireland, Cork. The PhD was funded by an Irish research council
+            (IRCSET) together with IBM, and was linked to an IBM research project on managing risk. My
+            research asked a simple question: how do you make a good choice when you care about several
+            things at once, such as cost and quality, and you are not sure exactly how much each one
+            matters? I developed new methods to answer it and, working with researchers at IBM Research
+            in Dublin, published them at leading AI conferences: <a class="conf-link" href="https://aaai.org/" target="_blank" rel="noopener noreferrer" title="Association for the Advancement of Artificial Intelligence">AAAI</a>, <a class="conf-link" href="https://www.ijcai.org/" target="_blank" rel="noopener noreferrer" title="International Joint Conference on Artificial Intelligence">IJCAI</a>, <a class="conf-link" href="https://www.auai.org/" target="_blank" rel="noopener noreferrer" title="Conference on Uncertainty in Artificial Intelligence">UAI</a>, <a class="conf-link" href="https://www.a4cp.org/" target="_blank" rel="noopener noreferrer" title="International Conference on Principles and Practice of Constraint Programming">CP</a> and <a class="conf-link" href="https://ictai.computer.org/" target="_blank" rel="noopener noreferrer" title="IEEE International Conference on Tools with Artificial Intelligence">ICTAI</a>.
+          </p>
+
+          <p>
+            After the PhD I won a <strong>Science Foundation Ireland research fellowship</strong> at the
+            Insight Centre for Data Analytics. There I worked on ways to make decisions from uncertain
+            data, as part of a research programme with United Technology Research Centre. In 2017 I moved
+            into industry as a Data Scientist at <strong>Johnson Controls</strong>, a large
+            building-technology company. I built AI models for security alarms, building access control
+            and retail data. Eight of my nine US patents came from that work.
+          </p>
+
+          <p>
+            In 2020 I joined Extreme Networks. The ideas I had worked on for a decade, making good
+            decisions with uncertain information, fitted computer networks naturally. As AI language
+            models became more capable, my work grew to include them, always checked against real data
+            and expert knowledge so that their answers can be trusted.
+          </p>
+
+          <h2 style="font-family:var(--serif);font-weight:500;font-size:1.6rem;line-height:1.2;letter-spacing:-0.01em;margin:32px 0 12px;color:var(--ink)">What draws me to this work</h2>
+
+          <p>
+            I enjoy problems where the data is messy, the clues are faint, and a decision still has to
+            be made. I like taking an idea from an early experiment all the way to a tool that people
+            rely on every day, and I would rather be honest about uncertainty than hide it.
+          </p>
+
+          <p>
+            I work best in teams where engineers, scientists and product managers talk openly about
+            trade-offs. I am happiest when a research idea becomes something useful in a real product.
+          </p>
+
+          <h2 style="font-family:var(--serif);font-weight:500;font-size:1.6rem;line-height:1.2;letter-spacing:-0.01em;margin:32px 0 12px;color:var(--ink)">Outside the work</h2>
+
+          <p>
+            I speak <strong>English, Hindi, Telugu and Urdu</strong>, and I still enjoy the mathematics
+            I used to teach.
+          </p>
+        </div>
+
+        <aside class="about-side" aria-label="At a glance">
+          <img class="profile-photo" src="assets/img/profile.jpg" width="800" height="800" alt="Portrait of Abdul Razak, PhD" />
+          <h3>At a glance</h3>
+          <dl>
+            <div>
+              <dt>Currently</dt>
+              <dd>Staff Data Scientist, Extreme Networks, Scottsdale, Arizona</dd>
+            </div>
+            <div>
+              <dt>Previously</dt>
+              <dd>Cork, Ireland for 13 years across NUI Cork, Insight Centre, Johnson Controls and Extreme Networks</dd>
+            </div>
+            <div>
+              <dt>Doctorate</dt>
+              <dd>PhD, Artificial Intelligence, National University of Ireland, Cork</dd>
+            </div>
+            <div>
+              <dt>Other degrees</dt>
+              <dd>MSc Mathematics with Computer Science, BSc Mathematics, Statistics and Computer Science (Osmania University)</dd>
+            </div>
+            <div>
+              <dt>Recognition</dt>
+              <dd>9 granted US patents; research funding from Science Foundation Ireland, and from IRCSET with IBM</dd>
+            </div>
+            <div>
+              <dt>Membership</dt>
+              <dd>IEEE Senior Member</dd>
+            </div>
+            <div>
+              <dt>Languages</dt>
+              <dd>English, Hindi, Telugu, Urdu</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+  
+    </div>
+    <div class="part" id="practice" data-title="Practice">
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <p class="eyebrow">Practice</p>
+        <h2 class="part-title">Four practice areas, one underlying craft.</h2>
+        <p class="lede">
+          My work sits where research meets everyday engineering. Below are the four areas I have
+          worked in for many years, first in research and then in industry. For each one I explain
+          the problem, how I approach it and where I did the work.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <article class="practice" id="finding-causes">
+        <aside class="practice-side">
+          <span class="practice-num">Practice 01</span>
+          <h3>Using AI to Find the Cause of Problems</h3>
+          <span class="practice-tag">Current focus</span>
+        </aside>
+        <div class="practice-body">
+          <p>
+            Large computer systems produce far more data than any team can read. When something breaks,
+            the hard part is rarely spotting that something changed. It is working out which change
+            actually caused the problem.
+          </p>
+
+          <p>
+            At Extreme Networks I lead the data-science work on AI systems that do this detective work.
+            The AI does not guess from raw data. First, statistical checks pick out unusual behaviour.
+            Next, a map of how the equipment fits together adds context. Only then does an AI language
+            model suggest the likely causes and explain them in plain words.
+          </p>
+
+          <p>
+            These systems look into problems with devices connecting to the network, staying connected
+            as people move around a building, and equipment health, across thousands of network devices.
+            They also suggest the steps an engineer should take to fix each problem. Looking into a
+            routine fault now takes seconds instead of hours.
+          </p>
+
+          <p>
+            The same approach works in any industry with large amounts of day-to-day data: base the AI
+            on real evidence, and use it to give people clear explanations they can act on.
+          </p>
+
+          <div class="practice-pillset" aria-label="Skills and tools">
+            <span>AI language models</span>
+            <span>AI agents</span>
+            <span>Spotting unusual data</span>
+            <span>Knowledge graphs</span>
+            <span>Python</span>
+            <span>PySpark</span>
+            <span>PyFlink</span>
+            <span>AWS SageMaker</span>
+            <span>AWS Athena</span>
+          </div>
+          <p class="practice-foot">Extreme Networks, since 2020.</p>
+        </div>
+      </article>
+
+      <article class="practice" id="uncertain-data">
+        <aside class="practice-side">
+          <span class="practice-num">Practice 02</span>
+          <h3>Making Decisions with Uncertain Data</h3>
+          <span class="practice-tag">Foundation</span>
+        </aside>
+        <div class="practice-body">
+          <p>
+            Real-world data is often incomplete or noisy. A good model says how sure it is, not just
+            what it thinks, because the right decision depends on how far you can trust the answer.
+          </p>
+
+          <p>
+            At Johnson Controls I led the machine-learning work for products covering intruder alarms,
+            building access control and retail data. I built models that worked across many buildings
+            and sites. They sorted alarm panels into groups, traced events back to their causes, and
+            spotted early warning signs of security problems. Eight of my nine US patents came from this
+            work.
+          </p>
+
+          <p>
+            Before that, as a Science Foundation Ireland research fellow at the Insight Centre for Data
+            Analytics, I worked on ways to make decisions from uncertain data, as part of a research
+            programme with United Technology Research Centre.
+          </p>
+
+          <div class="practice-pillset" aria-label="Skills and tools">
+            <span>Statistics and probability</span>
+            <span>Machine learning</span>
+            <span>Grouping similar data</span>
+            <span>Finding root causes</span>
+            <span>PyMC3</span>
+            <span>BLOG</span>
+          </div>
+          <p class="practice-foot">Johnson Controls (2017 to 2020) and the Insight Centre for Data Analytics (2014 to 2017).</p>
+        </div>
+      </article>
+
+      <article class="practice" id="competing-goals">
+        <aside class="practice-side">
+          <span class="practice-num">Practice 03</span>
+          <h3>Balancing Competing Goals</h3>
+          <span class="practice-tag">Research</span>
+        </aside>
+        <div class="practice-body">
+          <p>
+            Most real decisions involve goals that pull in different directions, such as keeping costs
+            down while keeping quality high. Squashing everything into a single score hides those
+            trade-offs. My research looked at how to find good choices using only the trade-offs a
+            person is willing to state, even when they cannot say exactly how much each goal matters.
+          </p>
+
+          <p>
+            This was the subject of my PhD at the National University of Ireland, Cork, supervised by
+            Nic Wilson. With colleagues, including researchers at IBM Research in Dublin, I published
+            this work at leading AI conferences:
+            <a class="conf-link" href="https://aaai.org/" target="_blank" rel="noopener noreferrer" title="Association for the Advancement of Artificial Intelligence">AAAI</a>, <a class="conf-link" href="https://www.ijcai.org/" target="_blank" rel="noopener noreferrer" title="International Joint Conference on Artificial Intelligence">IJCAI</a>, <a class="conf-link" href="https://www.auai.org/" target="_blank" rel="noopener noreferrer" title="Conference on Uncertainty in Artificial Intelligence">UAI</a>, <a class="conf-link" href="https://www.a4cp.org/" target="_blank" rel="noopener noreferrer" title="International Conference on Principles and Practice of Constraint Programming">CP</a> and <a class="conf-link" href="https://ictai.computer.org/" target="_blank" rel="noopener noreferrer" title="IEEE International Conference on Tools with Artificial Intelligence">ICTAI</a>.
+          </p>
+
+          <p>
+            The same ideas work in industry. At Extreme Networks I used them to rank recommendations for
+            customers who care about different things, such as reliability, cost and coverage.
+          </p>
+
+          <div class="practice-pillset" aria-label="Skills and tools">
+            <span>Weighing trade-offs</span>
+            <span>Understanding preferences</span>
+            <span>Optimisation</span>
+            <span>ILOG CPLEX</span>
+            <span>LPSOLVE</span>
+            <span>C++</span>
+          </div>
+          <p class="practice-foot">National University of Ireland, Cork (2010 to 2014) and the Insight Centre for Data Analytics; later used at Extreme Networks.</p>
+        </div>
+      </article>
+
+      <article class="practice" id="research-to-products">
+        <aside class="practice-side">
+          <span class="practice-num">Practice 04</span>
+          <h3>Turning Research into Working Products</h3>
+          <span class="practice-tag">What ties it together</span>
+        </aside>
+        <div class="practice-body">
+          <p>
+            An idea that works in an experiment still has to work in a real system, with large amounts
+            of data, time limits and people who depend on the results. For more than ten years I have
+            taken AI systems from early experiments into everyday use.
+          </p>
+
+          <p>
+            I start by learning what the team that will run the system needs, and I keep the design
+            simple enough for them to understand from start to finish.
+          </p>
+
+          <p>
+            This is what ties the other three areas together. Research only creates value when it works
+            reliably in the real world.
+          </p>
+
+          <div class="practice-pillset" aria-label="Skills and tools">
+            <span>Python</span>
+            <span>SQL</span>
+            <span>PySpark</span>
+            <span>PyFlink</span>
+            <span>AWS SageMaker</span>
+            <span>AWS Athena</span>
+            <span>Azure Databricks</span>
+            <span>Live and batch data pipelines</span>
+          </div>
+          <p class="practice-foot">Every industry role since 2017.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section section-split">
+      <header class="section-head">
+        <p class="section-eyebrow">Where this has been done</p>
+        <h2>The organisations behind the work.</h2>
+        <p class="section-sub">
+          The four areas above run through all of these roles.
+        </p>
+      </header>
+
+      <div class="prose">
+        <p>
+          <strong>Extreme Networks</strong>, Staff Data Scientist (since 2020). I lead the data-science
+          work on AI systems that find and explain network problems, suggest fixes, and rank
+          recommendations for customers.
+        </p>
+
+        <p>
+          <strong>Johnson Controls</strong>, Data Scientist (2017 to 2020). I led the machine-learning
+          work for intruder-alarm, building-access and retail-data products. Eight of my US patents came
+          from this work.
+        </p>
+
+        <p>
+          <strong>Insight Centre for Data Analytics</strong>, NUI Cork, research fellow funded by Science
+          Foundation Ireland (2014 to 2017). I worked on ways to make decisions under uncertainty, in a
+          programme with United Technology Research Centre and partly with IBM Research in Dublin.
+        </p>
+
+        <p>
+          <strong>National University of Ireland, Cork</strong>, PhD in Artificial Intelligence (2010 to
+          2014). My research, funded by IRCSET together with IBM, was about making good decisions when
+          goals compete and preferences are not fully known.
+        </p>
+
+        <p>
+          <strong>Osmania University</strong>, Lecturer in Mathematics (2005 to 2010). I taught algebra,
+          calculus, and probability and statistics to university students.
+        </p>
+      </div>
+    </section>
+
+  
+    </div>
+    <div class="part" id="research" data-title="Research">
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <p class="eyebrow">Research</p>
+        <h2 class="part-title">Research, publications and education.</h2>
+        <p class="lede">
+          Research sits behind every system I have built. It asks how to make good decisions when
+          several goals matter and information is incomplete. I have published it at leading AI
+          conferences, and it still shapes how I work today.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-split">
+      <header class="section-head">
+        <p class="section-eyebrow">Research focus</p>
+        <h2>Making good decisions when goals compete and information is uncertain.</h2>
+      </header>
+
+      <div class="prose">
+        <p>
+          I did my PhD at the <strong>National University of Ireland, Cork</strong>, in the Cork
+          Constraint Computation Centre, funded by IRCSET together with IBM. It was part of
+          <strong>IBM's Risk Management Collaboratory project</strong>. The central question was this:
+          when someone has several goals that compete, but cannot say exactly how much each one
+          matters, how can a computer still find the choices they would prefer? And how can it do so
+          while asking them as few questions as possible?
+        </p>
+
+        <p>
+          My PhD produced new methods for finding good choices in these situations, and tested them
+          against the best methods available at the time. Working with <strong>IBM Research in
+          Dublin</strong> and colleagues at the Insight Centre, I extended the work to new ways of
+          learning what a person prefers, and to an interactive method that needs less information
+          from the decision maker. That method later became a US patent.
+        </p>
+
+        <p>
+          During my <strong>Science Foundation Ireland research fellowship</strong> at the Insight
+          Centre for Data Analytics (2014 to 2017), I applied these ideas to wider decision problems in
+          industry, as part of a research programme with United Technology Research Centre.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="collaborations">
+      <header class="section-head">
+        <p class="section-eyebrow">Independent research and collaborations</p>
+        <h2>Research beyond my main role.</h2>
+        <p class="section-sub">
+          Alongside my full-time role, I collaborate on research with clinicians and universities,
+          including as an independent researcher. The projects below are examples of current work.
+        </p>
+      </header>
+
+      <div class="cards">
+        <article class="card">
+          <p class="card-venue">Mayo Clinic, Radiology</p>
+          <h3>Healthcare research on heart imaging</h3>
+          <p class="card-body">As an independent researcher, I work with radiologists at Mayo Clinic. Our studies look at how access to specialist heart scans differs across US counties (published in the Journal of the American College of Radiology, 2026), whether AI can rewrite patient information in plain language without losing medical accuracy, and whether Medicare coverage rules for heart CT scans keep up with current evidence.</p>
+        </article>
+
+        <article class="card">
+          <p class="card-venue">Atlantic Technological University, Ireland</p>
+          <h3>The complete Wi-Fi experience</h3>
+          <p class="card-body">With a researcher at Atlantic Technological University (ATU), I wrote a review of how AI, including AI language models, can improve the whole Wi-Fi experience: connecting to a network, staying connected while moving around, and keeping apps working smoothly. It was recently submitted to the journal IEEE Communications Surveys &amp; Tutorials.</p>
+        </article>
+
+        <article class="card">
+          <p class="card-venue">NeoStay</p>
+          <h3>AI support for newborn intensive care</h3>
+          <p class="card-body">I lead the technical work on NeoStay, a research prototype, still in testing, designed to help newborn intensive care units estimate how long babies are likely to stay in hospital and plan how many nurses each shift needs.</p>
+        </article>
+      </div>
+
+      <div class="prose collab-note">
+        <p>
+          These are examples rather than a complete list. I am open to new research opportunities and
+          collaborations. I am equally keen to take research beyond the paper and turn it into working
+          systems and products that people use every day.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <header class="section-head">
+        <p class="section-eyebrow">Selected publications</p>
+        <h2>Research papers at <a class="conf-link" href="https://aaai.org/" target="_blank" rel="noopener noreferrer" title="Association for the Advancement of Artificial Intelligence">AAAI</a>, <a class="conf-link" href="https://www.ijcai.org/" target="_blank" rel="noopener noreferrer" title="International Joint Conference on Artificial Intelligence">IJCAI</a>, <a class="conf-link" href="https://www.auai.org/" target="_blank" rel="noopener noreferrer" title="Conference on Uncertainty in Artificial Intelligence">UAI</a>, <a class="conf-link" href="https://www.a4cp.org/" target="_blank" rel="noopener noreferrer" title="International Conference on Principles and Practice of Constraint Programming">CP</a>, <a class="conf-link" href="https://ictai.computer.org/" target="_blank" rel="noopener noreferrer" title="IEEE International Conference on Tools with Artificial Intelligence">ICTAI</a> and <a class="conf-link" href="https://www.jacr.org/" target="_blank" rel="noopener noreferrer" title="Journal of the American College of Radiology">JACR</a>.</h2>
+        <p class="section-sub">
+          Each paper was checked by independent experts before it was published. A complete list is
+          available on
+          <a href="https://scholar.google.com/citations?user=NeuA3uAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+          and
+          <a href="https://dblp.org/pid/120/1333.html" target="_blank" rel="noopener noreferrer">DBLP</a>.
+        </p>
+      </header>
+
+      <div class="cards">
+        <article class="card pub">
+          <p class="card-venue"><a href="https://www.jacr.org/" target="_blank" rel="noopener noreferrer" title="Journal of the American College of Radiology">JACR</a> 2026</p>
+          <h3>Area Deprivation, Rurality, and Accredited Cardiac Imaging Capacity in US Counties</h3>
+          <p class="card-authors">A. Razak, M. T. Stib, C. E. Jokerst, M. B. Gotway, C. A. Rojas, K. W. Cummings, M. Naeem. Journal of the American College of Radiology.</p>
+          <p class="card-links"><a href="https://doi.org/10.1016/j.jacr.2026.12.002" target="_blank" rel="noopener noreferrer">Article</a></p>
+        </article>
+
+        <article class="card pub">
+          <p class="card-venue"><a href="https://aaai.org/" target="_blank" rel="noopener noreferrer" title="Association for the Advancement of Artificial Intelligence">AAAI</a> 2017</p>
+          <h3>Multi-objective Influence Diagrams with Possibly Optimal Policies</h3>
+          <p class="card-authors">R. Marinescu, A. Razak, N. Wilson. Proceedings of the Thirty-first AAAI Conference on Artificial Intelligence.</p>
+          <p class="card-links"><a href="https://cora.ucc.ie/server/api/core/bitstreams/9ab02be5-a8fa-4173-bda2-0c58b4a6b673/content" target="_blank" rel="noopener noreferrer">PDF</a><a href="https://doi.org/10.1609/aaai.v31i1.11053" target="_blank" rel="noopener noreferrer">AAAI page</a></p>
+        </article>
+
+        <article class="card pub">
+          <p class="card-venue"><a href="https://ictai.computer.org/" target="_blank" rel="noopener noreferrer" title="IEEE International Conference on Tools with Artificial Intelligence">ICTAI</a> 2015</p>
+          <h3>The Comparison of Multi-Objective Preference Inference Based on Lexicographic and Weighted Average Models</h3>
+          <p class="card-authors">Anne-Marie, A. Razak, N. Wilson. Proceedings of the Twenty-seventh IEEE International Conference on Tools with Artificial Intelligence.</p>
+          <p class="card-links"><a href="https://doi.org/10.1109/ICTAI.2015.26" target="_blank" rel="noopener noreferrer">IEEE Xplore</a></p>
+        </article>
+
+        <article class="card pub">
+          <p class="card-venue">AIGM 2015</p>
+          <h3>Multi-Objective Constraint Optimisation with Lexicographic Preference Models</h3>
+          <p class="card-authors">Anne-Marie, A. Razak, N. Wilson. Workshop on Algorithmic Issues for Inference in Graphical Models.</p>
+        </article>
+
+        <article class="card pub">
+          <p class="card-venue"><a href="https://www.ijcai.org/" target="_blank" rel="noopener noreferrer" title="International Joint Conference on Artificial Intelligence">IJCAI</a> 2015</p>
+          <h3>Computing Possibly Optimal Solutions for Multi-Objective Constraint Optimisation with Trade-offs</h3>
+          <p class="card-authors">N. Wilson, A. Razak, R. Marinescu. Proceedings of the Twenty-fourth International Joint Conference on Artificial Intelligence.</p>
+          <p class="card-links"><a href="https://www.ijcai.org/Proceedings/15/Papers/120.pdf" target="_blank" rel="noopener noreferrer">PDF</a><a href="https://www.ijcai.org/Abstract/15/120" target="_blank" rel="noopener noreferrer">IJCAI page</a></p>
+        </article>
+
+        <article class="card pub">
+          <p class="card-venue"><a href="https://www.a4cp.org/" target="_blank" rel="noopener noreferrer" title="International Conference on Principles and Practice of Constraint Programming">CP</a> 2013</p>
+          <h3>Multi-objective Constraint Optimisation with Trade-offs</h3>
+          <p class="card-authors">R. Marinescu, A. Razak, N. Wilson. Proceedings of the Nineteenth International Conference on Principles and Practice of Constraint Programming.</p>
+          <p class="card-links"><a href="https://cora.ucc.ie/server/api/core/bitstreams/6f7cd28e-3b9e-458b-85a7-d2b15cb26e7a/content" target="_blank" rel="noopener noreferrer">PDF</a><a href="https://doi.org/10.1007/978-3-642-40627-0_38" target="_blank" rel="noopener noreferrer">Springer</a></p>
+        </article>
+
+        <article class="card pub">
+          <p class="card-venue"><a href="https://www.auai.org/" target="_blank" rel="noopener noreferrer" title="Conference on Uncertainty in Artificial Intelligence">UAI</a> 2012</p>
+          <h3>Multi-objective Influence Diagrams with Trade-offs</h3>
+          <p class="card-authors">R. Marinescu, A. Razak, N. Wilson. Proceedings of the Twenty-eighth Conference on Uncertainty in Artificial Intelligence.</p>
+          <p class="card-links"><a href="https://arxiv.org/pdf/1210.4911" target="_blank" rel="noopener noreferrer">PDF</a><a href="https://proceedings.mlr.press/r10/marinescu12a.html" target="_blank" rel="noopener noreferrer">PMLR page</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <header class="section-head">
+        <p class="section-eyebrow">Reviewing and talks</p>
+        <h2>Reviewing research and giving talks.</h2>
+      </header>
+
+      <div class="two-col">
+        <div>
+          <h3>Reviewing research papers</h3>
+          <ul class="bullets-plain">
+            <li><strong>Reviewer, Computers and Electrical Engineering (Elsevier).</strong> Reviewed more than 70 research papers sent to this journal, on AI, wireless networks and intelligent systems.</li>
+            <li><strong>Reviewer, IEEE International Conference on Communications (ICC).</strong> Reviewed AI research papers sent to the 2025 conference.</li>
+          </ul>
+
+          <h3 class="mt">Talks</h3>
+          <ul class="bullets-plain">
+            <li>Sapienza University of Rome, Italy. Talk on how to take people's preferences into account when making decisions, with and without uncertainty.</li>
+            <li>National University of Ireland, Cork. Talks during and after my PhD on balancing competing goals and learning what people prefer.</li>
+            <li>National University of Ireland, Galway. Invited talk on making decisions under uncertainty.</li>
+            <li>IBM Research, Dublin. Several talks during the IBM Risk Management Collaboratory and United Technology Research Centre projects.</li>
+            <li>International AI conferences and workshops. Talks and posters at AAAI, IJCAI, UAI, CP and ICTAI.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Education</h3>
+          <div class="edu" style="grid-template-columns:1fr">
+            <article class="edu-item">
+              <p class="edu-period">Nov 2010 to May 2014</p>
+              <h3>PhD in Computer Science (Artificial Intelligence)</h3>
+              <p class="edu-school">National University of Ireland, Cork, Ireland.<br/>Cork Constraint Computation Centre. Funded by IRCSET / IBM Enterprise Partnership Scheme.</p>
+              <p class="edu-thesis">Doctoral thesis: <a href="https://cora.ucc.ie/items/67124c4f-d36b-44a6-8420-25e1f5f7c84c" target="_blank" rel="noopener noreferrer"><em>Reasoning with Imprecise Trade-offs in Decision Making under Certainty and Uncertainty</em></a>.</p>
+            </article>
+            <article class="edu-item">
+              <p class="edu-period">Jun 2003 to May 2005</p>
+              <h3>MSc in Mathematics with Computer Science</h3>
+              <p class="edu-school">Osmania University, Hyderabad, India. Awarded the Osmania University merit scholarship.</p>
+            </article>
+            <article class="edu-item">
+              <p class="edu-period">Jun 2000 to Mar 2003</p>
+              <h3>BSc in Mathematics, Statistics and Computer Science</h3>
+              <p class="edu-school">Osmania University, Hyderabad, India.</p>
+            </article>
+          </div>
+
+          <h3 class="mt">Awards and recognition</h3>
+          <ul class="bullets-plain">
+            <li><strong>IEEE Senior Member</strong>, a grade given to engineers with significant professional achievement and experience.</li>
+            <li><strong>Science Foundation Ireland Post-Doctoral Fellowship</strong> at the Insight Centre for Data Analytics, National University of Ireland, Cork (2014 to 2017).</li>
+            <li><strong>IRCSET / IBM Enterprise Partnership Scheme (EPS) Scholarship</strong>, which funded the doctoral programme at the National University of Ireland, Cork (2010 to 2013).</li>
+            <li><strong>Osmania University Merit Scholarship</strong> awarded for the Master of Science programme (2003 to 2005).</li>
+            <li><strong>40th place</strong> in the Osmania University mathematics entrance test, 2003, out of about thirty thousand candidates for one hundred and twenty places on the main campus.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  
+    </div>
+    <div class="part" id="patents" data-title="Patents">
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <p class="eyebrow">Patents</p>
+        <h2 class="part-title">Nine granted US patents, grouped by theme.</h2>
+        <p class="lede">
+          I co-invented these patents with colleagues at Johnson Controls and with earlier research
+          partners, and they were granted between 2019 and 2021. I have grouped them by the kind of
+          problem each one solves, which makes the ideas easier to follow.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-compact">
+      <header class="section-head">
+        <p class="section-eyebrow">Public listings</p>
+        <h2>Where to read the full patents.</h2>
+        <p class="section-sub">
+          Full filings are public and can be searched at
+          <a href="https://patents.justia.com/inventor/abdul-razak" target="_blank" rel="noopener noreferrer">Justia Patents</a>
+          and
+          <a href="https://patents.google.com/?inventor=Abdul+Razak" target="_blank" rel="noopener noreferrer">Google Patents</a>.
+        </p>
+      </header>
+    </section>
+
+    <section class="section">
+      <article class="patent-group" id="decision-intelligence">
+        <header class="patent-group-head">
+          <h2>Better decisions and maintenance</h2>
+          <span class="count">3 patents</span>
+        </header>
+        <p class="patent-group-intro">
+          These patents are closest to my academic research. They cover how a system weighs
+          trade-offs, plans maintenance when the future is uncertain, and works out why something
+          went wrong.
+        </p>
+
+        <div class="cards">
+          <article class="card">
+            <p class="card-year">2019</p>
+            <h3>Interactive method to reduce the amount of trade-off information required from decision-maker in multi-attribute decision-making under uncertainty</h3>
+            <p class="card-authors">Abdul Razak, Lea A. Deleris, Radu Marinescu, Peter Nicholas Wilson.</p>
+          </article>
+
+          <article class="card">
+            <p class="card-year">2019</p>
+            <h3>Virtual Maintenance Manager</h3>
+            <p class="card-authors">Abdul Razak, Gopi Subramanian, Conor Joseph Donovan.</p>
+          </article>
+
+          <article class="card">
+            <p class="card-year">2021</p>
+            <h3>Root-cause analysis of event occurrences</h3>
+            <p class="card-authors">Donagh Horgan, Abdul Razak, Giacomo Bernardi.</p>
+          </article>
+        </div>
+      </article>
+
+      <article class="patent-group" id="alarm-management">
+        <header class="patent-group-head">
+          <h2>Managing alarms</h2>
+          <span class="count">3 patents</span>
+        </header>
+        <p class="patent-group-intro">
+          These patents make large alarm systems easier to run: sorting alarm panels into groups
+          automatically, managing alarm data across many sites, and changing alarm rules safely.
+        </p>
+
+        <div class="cards">
+          <article class="card">
+            <p class="card-year">2020</p>
+            <h3>Automated Alarm Panel Classification using Pareto Optimization</h3>
+            <p class="card-authors">Abdul Razak, Michael Stewart, Gopi Subramanian.</p>
+          </article>
+
+          <article class="card">
+            <p class="card-year">2021</p>
+            <h3>Systems and methods for managing alarm data of multiple locations</h3>
+            <p class="card-authors">Abdul Razak.</p>
+          </article>
+
+          <article class="card">
+            <p class="card-year">2021</p>
+            <h3>Building security system with alarm lists and alarm rule editing</h3>
+            <p class="card-authors">Maebh Costello, Federico Fala, Jan R. Holliday, Nicolae Bogdan Pavel, Abdul Razak.</p>
+          </article>
+        </div>
+      </article>
+
+      <article class="patent-group" id="building-security">
+        <header class="patent-group-head">
+          <h2>Building security</h2>
+          <span class="count">3 patents</span>
+        </header>
+        <p class="patent-group-intro">
+          These patents use data from security systems to keep buildings safe: spotting misuse, such
+          as people using emergency fire exits when they should not, recognising warning signs in a
+          way that works at any site, and managing security systems from end to end.
+        </p>
+
+        <div class="cards">
+          <article class="card">
+            <p class="card-year">2020</p>
+            <h3>Systems and Methods for Managing a Security System</h3>
+            <p class="card-authors">Marcin Dziduch, Conor Joseph Donovan, Abdul Razak.</p>
+          </article>
+
+          <article class="card">
+            <p class="card-year">2020</p>
+            <h3>Rules-based method of identifying misuse of emergency fire exits using data generated by a security alarm system</h3>
+            <p class="card-authors">Marcin Dziduch, Conor Joseph Donovan, Abdul Razak.</p>
+          </article>
+
+          <article class="card">
+            <p class="card-year">2020</p>
+            <h3>Building security analysis system with site-independent signature generation for predictive security analysis</h3>
+            <p class="card-authors">Marcin Dziduch, Conor Joseph Donovan, Abdul Razak.</p>
+          </article>
+        </div>
+      </article>
+    </section>
+
+    <section class="section section-split">
+      <header class="section-head">
+        <p class="section-eyebrow">Context</p>
+        <h2>How these patents came about.</h2>
+      </header>
+      <div class="prose">
+        <p>
+          Eight of the nine patents came from my time at <strong>Johnson Controls</strong> (2017 to
+          2020). The other came from research with IBM colleagues during my PhD. A patent is not the
+          work itself. It records the parts of the work that were new enough, and useful enough, to
+          protect.
+        </p>
+
+        <p>
+          I see patents much like research papers: a way to put an idea on the public record so that
+          others can build on it. The topics above reflect the problems I worked on at that time. My
+          more recent AI work is described on the <a href="#practice">Practice</a> page.
+        </p>
+      </div>
+    </section>
+  
+    </div>
+    <div class="part" id="contact" data-title="Contact">
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <p class="eyebrow">Contact</p>
+        <h2 class="part-title">Where to find me online.</h2>
+        <p class="lede">
+          The links below are the best ways to reach me, or to find my published work.
+          <strong>LinkedIn is the quickest way</strong> to start a conversation.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <header class="section-head">
+        <p class="section-eyebrow">Get in touch</p>
+        <h2>For a conversation.</h2>
+      </header>
+
+      <div class="contact-grid">
+        <a class="contact-card" href="cv/Abdul-Razak-CV.pdf" target="_blank" rel="noopener">
+          <span class="contact-label">CV</span>
+          <span class="contact-value">Download (PDF, 2 pages)</span>
+          <span class="hint">A short summary of my work, research and patents.</span>
+        </a>
+
+        <a class="contact-card" href="https://www.linkedin.com/in/data-analytics/" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">/in/data-analytics</span>
+          <span class="hint">Best for new conversations, job opportunities and working together.</span>
+        </a>
+
+        <a class="contact-card" href="https://www.researchgate.net/profile/Abdul-Razak-8" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">ResearchGate</span>
+          <span class="contact-value">Abdul-Razak-8</span>
+          <span class="hint">For questions about my research and published papers.</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <header class="section-head">
+        <p class="section-eyebrow">Research profiles</p>
+        <h2>To see my published research.</h2>
+      </header>
+
+      <div class="contact-grid">
+        <a class="contact-card" href="https://scholar.google.com/citations?user=NeuA3uAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">Google Scholar</span>
+          <span class="contact-value">View publications</span>
+          <span class="hint">A full list of my papers, and how often other researchers cite them.</span>
+        </a>
+
+        <a class="contact-card" href="https://dblp.org/pid/120/1333.html" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">DBLP</span>
+          <span class="contact-value">120/1333</span>
+          <span class="hint">A trusted computer-science index that lists my conference papers.</span>
+        </a>
+
+        <a class="contact-card" href="https://orcid.org/0009-0004-6819-147X" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">ORCID</span>
+          <span class="contact-value">0009-0004-6819-147X</span>
+          <span class="hint">A permanent ID that links all of my research work.</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <header class="section-head">
+        <p class="section-eyebrow">Patent listings</p>
+        <h2>To see my patents.</h2>
+      </header>
+
+      <div class="contact-grid">
+        <a class="contact-card" href="https://patents.justia.com/inventor/abdul-razak" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">Justia Patents</span>
+          <span class="contact-value">9 granted US patents</span>
+          <span class="hint">The full text of each patent and its history.</span>
+        </a>
+
+        <a class="contact-card" href="https://patents.google.com/?inventor=Abdul+Razak" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">Google Patents</span>
+          <span class="contact-value">Search by inventor</span>
+          <span class="hint">Each patent, with related patents and citations.</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section section-split">
+      <header class="section-head">
+        <p class="section-eyebrow">A short note</p>
+        <h2>On reaching out.</h2>
+      </header>
+      <div class="prose">
+        <p>
+          I read messages on LinkedIn and ResearchGate carefully and try to reply promptly. The most
+          helpful messages say, in two or three sentences, who you are, what you are working on and
+          what you would like to talk about. I am open to research collaborations, job opportunities,
+          and conversations with teams whose work overlaps with mine. I am especially interested in
+          turning research into working systems and products.
+        </p>
+      </div>
+    </section>
+  
+    </div>
   </main>
 
   <footer class="foot">
     <div class="foot-inner">
       <p>&copy; <span id="year"></span> Abdul Razak, PhD. All rights reserved.</p>
       <nav class="foot-nav" aria-label="Site sections">
-        <a href="about.html">About</a>
-        <a href="work.html">Practice</a>
-        <a href="research.html">Research</a>
-        <a href="patents.html">Patents</a>
-        <a href="contact.html">Contact</a>
+        <a href="#about">About</a>
+        <a href="#practice">Practice</a>
+        <a href="#research">Research</a>
+        <a href="#patents">Patents</a>
+        <a href="#contact">Contact</a>
         <a href="cv/Abdul-Razak-CV.pdf" target="_blank" rel="noopener">CV</a>
       </nav>
     </div>
   </footer>
+
+  <!-- Floating button and section menu: move between sections from anywhere -->
+  <button type="button" class="to-menu" id="toMenu" aria-label="Open the section menu" aria-haspopup="dialog" aria-controls="section-sheet">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+  </button>
+
+  <div class="sheet" id="section-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+    <div class="sheet__backdrop" data-sheet-close></div>
+    <div class="sheet__panel">
+      <div class="sheet__head">
+        <div>
+          <p class="sheet__kicker">Abdul Razak, PhD</p>
+          <p class="sheet__title" id="sheet-title">Go to section</p>
+        </div>
+        <button class="sheet__close" type="button" data-sheet-close aria-label="Close the section menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <button class="sheet__top" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+        Back to top
+      </button>
+      <nav class="sheet__grid" id="sheet-grid" aria-label="Sections"></nav>
+      <a class="sheet__cv" href="cv/Abdul-Razak-CV.pdf" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+        Open my CV (PDF)
+      </a>
+    </div>
+  </div>
 
   <script src="assets/js/main.js" defer></script>
 </body>
