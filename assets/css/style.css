@@ -621,6 +621,13 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: block; }
   font-size: 13px;
   color: var(--ink-mute);
 }
+.card-body {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+.collab-note { margin-top: 28px; }
 .card-links {
   display: flex;
   flex-wrap: wrap;
