@@ -34,14 +34,15 @@
 \color{ink}
 \setlength{\parindent}{0pt}
 \linespread{1.04}
+\setlength{\emergencystretch}{1.5em}
 
 \hypersetup{
   colorlinks=true, urlcolor=accent, linkcolor=accent,
   pdftitle={Abdul Razak, Curriculum Vitae},
   pdfauthor={Abdul Razak},
   pdfsubject={Curriculum Vitae},
-  pdfkeywords={artificial intelligence, multi-objective decision making,
-               probabilistic graphical models, generative AI}
+  pdfkeywords={data science, machine learning, generative AI, AIOps,
+               anomaly detection, root-cause analysis, patents}
 }
 \newcommand{\lnk}[2]{\href{#1}{\textcolor{linklight}{#2}}}
 
@@ -109,8 +110,8 @@
 \begin{tcolorbox}[
   colback=band, colframe=band, boxrule=0pt, arc=3pt,
   left=14pt, right=14pt, top=7pt, bottom=6pt, halign=center]
-  {\color{white}\fontsize{21}{23}\selectfont\scshape Abdul Razak}\\[3pt]
-  {\color{linklight}\normalsize\itshape Staff Data Scientist, Extreme Networks}\\[5pt]
+  {\color{white}\fontsize{21}{23}\selectfont\scshape Abdul Razak, PhD}\\[3pt]
+  {\color{linklight}\normalsize\itshape Staff Data Scientist \;\textbar\; Applied AI, Machine Learning and AI Operations}\\[5pt]
   {\color{white!45!band}\rule{0.94\linewidth}{0.5pt}}\\[5pt]
   {\small\color{white}
    Scottsdale, Arizona \quad\textbar\quad
@@ -118,188 +119,175 @@
    \lnk{mailto:razakmcs@gmail.com}{razakmcs@gmail.com}}\\[3pt]
   {\small\color{white}
    \lnk{https://abdulrazakucc.github.io/}{Portfolio} \quad\textbar\quad
-   \lnk{https://scholar.google.com/citations?user=NeuA3uAAAAAJ\&hl=en}{Google Scholar} \quad\textbar\quad
-   \lnk{https://dblp.org/pid/120/1333.html}{DBLP} \quad\textbar\quad
-   \lnk{https://orcid.org/0009-0004-6819-147X}{ORCID} \quad\textbar\quad
-   \lnk{https://patents.justia.com/inventor/abdul-razak}{Patents} \quad\textbar\quad
-   \lnk{https://www.linkedin.com/in/data-analytics/}{LinkedIn}}
+   \lnk{https://www.linkedin.com/in/data-analytics/}{LinkedIn} \quad\textbar\quad
+   \lnk{https://patents.google.com/?inventor=Abdul+Razak}{Patents} \quad\textbar\quad
+   \lnk{https://scholar.google.com/citations?user=NeuA3uAAAAAJ\&hl=en}{Google Scholar}}
 \end{tcolorbox}
 
-% ======================= research =====================================
-\section{Research Summary}
+% ======================= profile ======================================
+\section{Profile}
 
-Data scientist with more than a decade of experience taking machine-learning systems from
-prototype to production, backed by a research career in decision making under uncertainty. At
-Extreme Networks I lead the data-science work on generative models for network diagnosis. At
-Johnson Controls I built the probabilistic and rule-based models behind eight granted US patents in
-building security. The algorithms for multi-objective optimisation and preference inference that I
-developed during my doctorate and post-doctoral fellowship, published at AAAI, IJCAI, UAI, CP and
-ICTAI with colleagues at IBM Research Dublin, still shape how I model trade-offs in production.
+Staff data scientist who turns machine-learning research into products that companies sell and
+customers rely on. At \textbf{Extreme Networks} I lead the data-science work on AI for network
+operations, including \textbf{ExtremeCloud IQ CoPilot}, the company's paid AI-operations add-on, and
+generative-AI agents that find and explain network faults in seconds. At \textbf{Johnson Controls} I
+was the machine-learning lead for intrusion-alarm analytics, including the \textbf{False Alarm
+Reduction Service (FARS)}, a subscription service launched in 2019. Named inventor on \textbf{11
+granted US patents}; PhD in Artificial Intelligence, with research published at AAAI, IJCAI and UAI.
 
 \vspace{4pt}
 \begin{tcolorbox}[colback=panel, colframe=rule, boxrule=0.4pt, arc=2pt,
                   left=9pt, right=9pt, top=5pt, bottom=5pt]
-  {\small\bfseries\color{accent}Research interests.}\;
-  Multi-objective decision making under uncertainty; preference elicitation and inference;
-  probabilistic graphical models; machine learning; large language models and generative AI.
+  {\small\bfseries\color{accent}Core strengths.}\;
+  {\small Generative AI and LLM agents; anomaly detection and root-cause analysis; Bayesian and
+  probabilistic modelling; optimisation and decision making under uncertainty; recommendation
+  ranking; production data pipelines on AWS and Azure; leading work from prototype to product.}
 \end{tcolorbox}
 
-% ======================= education ====================================
-\section{Education}
-\begin{dated}
-  \item[2010--2014]
-    \role{PhD, Computer Science (Artificial Intelligence)}
-         {National University of Ireland, Cork. Cork Constraint Computation Centre}\\[1.5pt]
-    Thesis: \textit{Reasoning with Imprecise Trade-offs in Decision Making under Certainty and
-    Uncertainty}, supervised by Nic Wilson. Funded by the IRCSET\,/\,IBM Enterprise Partnership Scheme.
-  \item[2003--2005]
-    \role{MSc, Mathematics with Computer Science}{Osmania University, Hyderabad, India}\\[1.5pt]
-    Awarded the university merit scholarship.
-  \item[2000--2003]
-    \role{BSc, Mathematics, Statistics and Computer Science}{Osmania University, Hyderabad, India}
-\end{dated}
-
-% ======================= appointments =================================
-\section{Professional Appointments}
-\begin{dated}
-  \item[Since 2020]
-    \role{Staff Data Scientist}{Extreme Networks. Scottsdale, Arizona; previously Cork, Ireland}
+% ======================= experience ===================================
+\section{Experience}
+\begin{dated}[6pt]
+  \item[2020--now]
+    \role{Staff Data Scientist}{Extreme Networks \;\textperiodcentered\; Scottsdale, Arizona; previously Cork, Ireland}
     \begin{duties}
-      \item Lead the data-science work on generative models for network diagnosis, where language models
-            generate and explain hypotheses over evidence drawn from anomaly detection, a knowledge graph and
-            live telemetry.
-      \item Built agent workflows that triage client connectivity, roaming and device-health problems across
-            thousands of access points and switches, and draft the remediation steps an operator applies in the
-            field.
-      \item Developed correlation and inference pipelines over telemetry, device health and client-experience
-            metrics, so that investigation of a routine fault now takes seconds rather than the hours it once demanded.
-      \item Adapted the preference-inference methods from my research to rank networking recommendations for
-            customers whose priorities differ in reliability, cost and coverage across deployments of every
-            size.
+      \item Data-science work on \textbf{ExtremeCloud IQ CoPilot}, Extreme's AI-operations
+            add-on licence for its cloud network-management platform: anomaly detection and plain-language
+            insights on client connectivity, roaming and device health.
+      \item Lead the data science behind generative-AI network diagnosis. Language-model agents work from
+            anomaly detection, a knowledge graph and live telemetry to explain faults and draft the fix
+            an engineer applies. Investigating a routine fault now takes seconds instead of hours.
+      \item Invented an event-correlation method that finds the root cause of network events without a
+            fixed time window, granted as \textbf{two US patents} (2023).
+      \item Adapted preference-inference methods from my research to rank recommendations for customers
+            whose priorities on reliability, cost and coverage differ.
     \end{duties}
   \item[2017--2020]
-    \role{Data Scientist}{Johnson Controls. Cork, Ireland}
+    \role{Data Scientist, Machine-Learning Lead}{Johnson Controls \;\textperiodcentered\; Cork, Ireland}
     \begin{duties}
       \item Machine-learning lead for the intrusion-alarm, access-control and retail-analytics product lines.
-      \item Alarm-panel classification by Pareto optimisation, root-cause analysis of events, and
-            site-independent signature generation for predictive security analysis. Eight of my granted US
-            patents came from this work.
-      \item Relational probabilistic models in BLOG and Bayesian inference in PyMC3 across multi-site estates.
+      \item Data-science work behind the \textbf{False Alarm Reduction Service (FARS)}, a subscription
+            service that applies machine learning to intrusion-alarm data so that customers know which
+            panels and sites to fix first. Johnson Controls markets it as cutting false alarms by up to
+            72\%; it was runner-up for Central Station\,/\,Monitoring in \textit{Security Sales \&
+            Integration}'s Most Valuable Security Products of 2019.
+      \item Models that rank alarm panels by noisiness, compare alarm data across sites, flag misuse of
+            emergency exits and predict security events at any site. \textbf{Seven patented inventions}
+            came from this work.
+      \item Bayesian and relational probabilistic models (PyMC3, BLOG) running across multi-site customer
+            estates.
     \end{duties}
   \item[2014--2017]
-    \role{Post-Doctoral Fellow, Science Foundation Ireland}
-         {Insight Centre for Data Analytics, NUI Cork}
+    \role{Research Fellow, Science Foundation Ireland}{Insight Centre for Data Analytics, NUI Cork}
     \begin{duties}
-      \item Probabilistic graphical models, clustering and influence diagrams for industrial decision problems,
-            within a joint machine-learning research programme run with United Technology Research Centre and its partners.
-      \item Preference inference with lexicographic and weighted-average models, partly with IBM Research
-            Dublin.
+      \item Applied research for industry partners: probabilistic graphical models, clustering and
+            influence diagrams for decision problems from United Technology Research Centre.
+      \item Preference-inference methods, partly with IBM Research Dublin; published at AAAI, IJCAI and ICTAI.
+    \end{duties}
+  \item[2010--2014]
+    \role{PhD Researcher}{Cork Constraint Computation Centre, NUI Cork, with IBM Research Dublin}
+    \begin{duties}
+      \item Algorithms for decisions with several competing goals. One method became an IBM patent
+            (2016, with a follow-on in 2019).
     \end{duties}
   \item[2005--2010]
-    \role{Lecturer in Mathematics}{Osmania University. Hyderabad, India}
+    \role{Lecturer in Mathematics}{Osmania University \;\textperiodcentered\; Hyderabad, India}
     \begin{duties}
-      \item Undergraduate teaching in algebra, real and numerical analysis, calculus, probability and
-            statistics.
+      \item Taught algebra, calculus, analysis, probability and statistics to undergraduates.
     \end{duties}
 \end{dated}
 
 \clearpage
 
+% ======================= patents ======================================
+\section{Granted US Patents}
+{\small\color{soft}11 granted US patents covering nine inventions, 2016 to 2024. Full records on
+ \href{https://patents.google.com/?inventor=Abdul+Razak}{Google Patents}.}
+
+\group{Extreme Networks}
+\begin{refs}
+  \item[2023] Root-cause analysis of event occurrences. \venue{US~11,570,039 and US~11,695,620.}
+\end{refs}
+
+\group{Johnson Controls}
+\begin{refs}
+  \item[2024] Building security system with alarm lists and alarm rule editing. \venue{US~12,008,886.}
+  \item[2023] Systems and methods for managing a security system. \venue{US~11,595,241.}
+  \item[2021] Systems and methods for managing alarm data of multiple locations. \venue{US~11,094,186.}
+  \item[2021] Building security analysis system with site-independent signature generation
+        for predictive security analysis.\newline\venue{US~11,012,457.}
+  \item[2021] Virtual maintenance manager. \venue{US~10,916,121.}
+  \item[2020] Rules-based method of identifying misuse of emergency fire exits using data generated
+        by a security alarm system. \venue{US~10,600,316.}
+  \item[2020] Automated alarm panel classification using Pareto optimization.
+        \venue{US~10,573,168, reissued in 2024 as US~RE49,864.}
+\end{refs}
+
+\group{IBM and University College Cork}
+\begin{refs}
+  \item[2016] Interactive method to reduce the amount of tradeoff information required from decision
+        makers in multi-attribute decision making under uncertainty. \venue{US~9,251,461 and
+        US~10,366,331 (2019).}
+\end{refs}
+
+% ======================= education ====================================
+\section{Education}
+\begin{dated}[3pt]
+  \item[2010--2014]
+    {\normalsize\bfseries PhD, Computer Science (Artificial Intelligence)}\;\;{\color{accent}National University of Ireland, Cork}\\[1.5pt]
+    Thesis: \textit{Reasoning with Imprecise Trade-offs in Decision Making under Certainty and
+    Uncertainty}. Funded by the IRCSET\,/\,IBM Enterprise Partnership Scheme.
+  \item[2003--2005]
+    {\normalsize\bfseries MSc, Mathematics with Computer Science}\;\;{\color{accent}Osmania University, Hyderabad, India}
+  \item[2000--2003]
+    {\normalsize\bfseries BSc, Mathematics, Statistics and Computer Science}\;\;{\color{accent}Osmania University, Hyderabad, India}
+\end{dated}
+
 % ======================= publications =================================
-\section{Peer-Reviewed Publications}
-{\small\color{soft}Listed most recent first. Complete record on
- \href{https://scholar.google.com/citations?user=NeuA3uAAAAAJ\&hl=en}{Google Scholar} and
- \href{https://dblp.org/pid/120/1333.html}{DBLP}.}
+\section{Publications}
+{\small\color{soft}Seven peer-reviewed papers. Full record on
+ \href{https://scholar.google.com/citations?user=NeuA3uAAAAAJ\&hl=en}{Google Scholar}.}
 \begin{refs}
   \item[2026] \me, M.~T.~Stib, C.~E.~Jokerst, M.~B.~Gotway, C.~A.~Rojas, K.~W.~Cummings,
         M.~Naeem. Area deprivation, rurality, and accredited cardiac imaging capacity in US
-        counties. \venue{Journal of the American College of Radiology (JACR).}
+        counties. \venue{Journal of the American College of Radiology.}
   \item[2017] R.~Marinescu, \me, N.~Wilson. Multi-objective influence diagrams with possibly
-        optimal policies. \venue{Proceedings of the 31st AAAI Conference on Artificial
-        Intelligence.}
-  \item[2015] Anne-Marie, \me, N.~Wilson. The comparison of multi-objective preference inference
-        based on lexicographic and weighted average models. \venue{Proceedings of the 27th IEEE
-        International Conference on Tools with Artificial Intelligence (ICTAI).}
+        optimal policies. \venue{AAAI Conference on Artificial Intelligence.}
   \item[2015] N.~Wilson, \me, R.~Marinescu. Computing possibly optimal solutions for
-        multi-objective constraint optimisation with trade-offs. \venue{Proceedings of the 24th
-        International Joint Conference on Artificial Intelligence (IJCAI).}
-  \item[2015] Anne-Marie, \me, N.~Wilson. Multi-objective constraint optimisation with lexicographic
-        preference models. \venue{Workshop on Algorithmic Issues for Inference in Graphical Models
-        (AIGM).}
-  \item[2013] R.~Marinescu, \me, N.~Wilson. Multi-objective constraint optimisation with trade-offs.
-        \venue{Proceedings of the 19th International Conference on Principles and Practice of
-        Constraint Programming (CP).}
-  \item[2012] R.~Marinescu, \me, N.~Wilson. Multi-objective influence diagrams with trade-offs.
-        \venue{Proceedings of the 28th Conference on Uncertainty in Artificial Intelligence (UAI).}
+        multi-objective constraint optimisation with tradeoffs. \venue{International Joint
+        Conference on Artificial Intelligence (IJCAI).}
+  \item[2015] A.-M.~George, \me, N.~Wilson. The comparison of multi-objective preference
+        inference based on lexicographic and weighted average models. \venue{IEEE International
+        Conference on Tools with Artificial Intelligence (ICTAI).}
+  \item[2015] A.-M.~George, \me, N.~Wilson. Multi-objective constraint optimisation with
+        lexicographic preference models. \venue{Workshop on Algorithmic Issues for Inference in
+        Graphical Models (AIGM).}
+  \item[2013] R.~Marinescu, \me, N.~Wilson. Multi-objective constraint optimization with tradeoffs.
+        \venue{Principles and Practice of Constraint Programming (CP).}
+  \item[2012] R.~Marinescu, \me, N.~Wilson. Multi-objective influence diagrams.
+        \venue{Conference on Uncertainty in Artificial Intelligence (UAI).}
 \end{refs}
 
-% ======================= patents ======================================
-\section{Granted US Patents}
-{\small\color{soft}Nine granted between 2019 and 2021, grouped by subject. Filings are searchable on
- \href{https://patents.justia.com/inventor/abdul-razak}{Justia} and
- \href{https://patents.google.com/?inventor=Abdul+Razak}{Google Patents}.}
-
-\group{Decision intelligence and maintenance}
-\begin{refs}
-  \item[2019] \me, L.\,A.~Deleris, R.~Marinescu, N.~Wilson. Interactive method to reduce the amount
-        of trade-off information required from decision-maker in multi-attribute decision-making
-        under uncertainty.
-  \item[2019] \me, G.~Subramanian, C.\,J.~Donovan. Virtual maintenance manager.
-  \item[2021] D.~Horgan, \me, G.~Bernardi. Root-cause analysis of event occurrences.
-\end{refs}
-
-\group{Alarm management}
-\begin{refs}
-  \item[2020] \me, M.~Stewart, G.~Subramanian. Automated alarm panel classification using Pareto
-        optimization.
-  \item[2021] \me. Systems and methods for managing alarm data of multiple locations.
-  \item[2021] M.~Costello, F.~Fala, J.\,R.~Holliday, N.\,B.~Pavel, \me. Building security system
-        with alarm lists and alarm rule editing.
-\end{refs}
-
-\group{Building security analytics}
-\begin{refs}
-  \item[2020] M.~Dziduch, C.\,J.~Donovan, \me. Building security analysis system with
-        site-independent signature generation for predictive security analysis.
-  \item[2020] M.~Dziduch, C.\,J.~Donovan, \me. Rules-based method of identifying misuse of
-        emergency fire exits using data generated by a security alarm system.
-  \item[2020] M.~Dziduch, C.\,J.~Donovan, \me. Systems and methods for managing a security system.
-\end{refs}
-
-% ======================= honours ======================================
-\section{Honours and Funding}
+% ======================= recognition ==================================
+\section{Recognition and Professional Activity}
 \begin{plainlist}
-  \item IEEE Senior Member.
-  \item Science Foundation Ireland post-doctoral fellowship, Insight Centre for Data Analytics,
-        NUI Cork, 2014 to 2017.
-  \item IRCSET\,/\,IBM Enterprise Partnership Scheme scholarship, full doctoral funding, 2010 to 2013.
-  \item Osmania University merit scholarship (MSc, 2003 to 2005), and 40th place of roughly
-        30{,}000 candidates in the university mathematics entrance examination.
-\end{plainlist}
-
-% ======================= service ======================================
-\section{Academic Service and Invited Talks}
-\begin{plainlist}
-  \item Reviewer, \textit{Computers and Electrical Engineering} (Elsevier). More than 70
-        manuscripts in artificial intelligence, wireless networking and intelligent systems.
-  \item Reviewer, IEEE International Conference on Communications (ICC), artificial-intelligence
-        submissions to the 2025 technical programme.
-  \item Invited talks: Sapienza University of Rome, on preference handling in decision making under
-        certainty and uncertainty; NUI Galway, on probabilistic decision making under uncertainty;
-        NUI Cork and IBM Research Dublin, during the Risk Management Collaboratory and United
-        Technology Research Centre programmes.
-  \item Conference presentations, oral and poster, at AAAI, IJCAI, UAI, CP and ICTAI.
-  \item Five years of undergraduate lecturing, and mentoring of junior data scientists in industry.
+  \item IEEE Senior Member. Reviewer for \textit{Computers and Electrical Engineering} (Elsevier), more than 70
+        manuscripts, and for the IEEE International Conference on Communications (ICC 2025).
+  \item Science Foundation Ireland research fellowship (2014 to 2017); IRCSET\,/\,IBM doctoral
+        scholarship (2010 to 2013); invited talks at Sapienza University of Rome and IBM Research Dublin.
+  \item Research collaborations: radiologists at Mayo Clinic, as an independent researcher;
+        Atlantic Technological University, on AI for the Wi-Fi experience; technical lead of a
+        healthcare AI prototype.
 \end{plainlist}
 
 % ======================= tools ========================================
 \section{Technical Skills}
-\begin{description}[leftmargin=0.82in, style=sameline,
+\begin{description}[leftmargin=0.95in, style=sameline,
                     font={\small\bfseries\color{accent}},
                     topsep=3pt, itemsep=2pt, parsep=0pt]
-  \item[Programming] Python, C++ (STL, Boost, Eigen), SQL, PySpark, PyFlink.
-  \item[Modelling] PyMC3, BLOG, Swift, ILOG CPLEX, LPSOLVE, scikit-learn.
-  \item[Platforms] AWS SageMaker and Athena, Azure Databricks, streaming and batch pipelines.
+  \item[Modelling] LLM agents, knowledge graphs, anomaly detection, root-cause analysis, Bayesian
+        inference (PyMC3, BLOG), scikit-learn, ILOG CPLEX.
+  \item[Engineering] Python, SQL, PySpark, PyFlink, C++; AWS SageMaker and Athena, Azure
+        Databricks; streaming and batch pipelines.
   \item[Languages] English, Hindi, Telugu, Urdu.
 \end{description}
 
